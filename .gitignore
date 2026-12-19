@@ -1,0 +1,28 @@
+# Environment & secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.jar
+*.class
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# IDEs & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Docker / DB data
+pgdata/
