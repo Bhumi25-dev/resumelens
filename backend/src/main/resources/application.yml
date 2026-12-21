@@ -2,7 +2,7 @@ spring:
   application:
     name: resumelens
   datasource:
-    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:resumelens}
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5433}/${DB_NAME:resumelens}
     username: ${DB_USER:resumelens}
     password: ${DB_PASSWORD:resumelens_dev}
   jpa:
