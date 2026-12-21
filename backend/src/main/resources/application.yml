@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: resumelens
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:resumelens}
+    username: ${DB_USER:resumelens}
+    password: ${DB_PASSWORD:resumelens_dev}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
