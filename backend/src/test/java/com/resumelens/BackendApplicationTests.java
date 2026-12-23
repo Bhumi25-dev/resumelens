@@ -1,4 +1,4 @@
-package com.resumelens.backend;
+package com.resumelens;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
